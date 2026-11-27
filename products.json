@@ -1,0 +1,62 @@
+[
+  {
+    "sku": "10897",
+    "name": "5 Peberkorn",
+    "brand": "KILIC",
+    "category": "Krydderier",
+    "weight": "25 g",
+    "subcategory": "Blandinger",
+    "source": "https://megafood.dk/kilic-5-peberkorn-25g-10897",
+    "image": "https://megafood.dk/product/image/mediumlarge/10897_0.jpeg"
+  },
+  {
+    "sku": "10899",
+    "name": "7 Krydderi",
+    "brand": "KILIC",
+    "category": "Krydderier",
+    "weight": "60 g",
+    "subcategory": "Blandinger",
+    "source": "https://megafood.dk/kilic-7-krydderi-60g-10899",
+    "image": "https://megafood.dk/product/image/mediumlarge/10899_0.jpeg"
+  },
+  {
+    "sku": "10672",
+    "name": "Bønner, Røde Kidney",
+    "brand": "KILIC",
+    "category": "Bælgfrugter",
+    "weight": "900 g",
+    "subcategory": "Bønner",
+    "source": "https://megafood.dk/kilic-b%C3%B8nner-r%C3%B8de-kidney-900g-10672",
+    "image": "https://megafood.dk/product/image/mediumlarge/10672_0.jpeg"
+  },
+  {
+    "sku": "15934",
+    "name": "Cecil Ost",
+    "brand": "Yayla",
+    "category": "Mejeriprodukter",
+    "weight": "150 g",
+    "subcategory": "",
+    "source": "https://megafood.dk/_yayla-ost-cecil-ost-150g-15934",
+    "image": "https://megafood.dk/product/image/mediumlarge/15934_0.png"
+  },
+  {
+    "sku": "10300",
+    "name": "Sucuk, Kangal",
+    "brand": "Efepasa",
+    "category": "Kødprodukter",
+    "weight": "1 kg",
+    "subcategory": "",
+    "source": "https://megafood.dk/efepasa-sucuk-kangal-1kg-10300",
+    "image": "https://megafood.dk/product/image/mediumlarge/10300_0.jpeg"
+  },
+  {
+    "sku": "15832",
+    "name": "Cheesecake, San Sebastian, Frost",
+    "brand": "Breadhouse",
+    "category": "Bagværk & dej",
+    "weight": "1920 g",
+    "subcategory": "",
+    "source": "https://megafood.dk/breadhouse-cheesecake-san-sebastian-frost-1920g-15832",
+    "image": null
+  }
+]
