@@ -7,7 +7,8 @@
     "weight": "25 g",
     "subcategory": "Blandinger",
     "source": "https://megafood.dk/kilic-5-peberkorn-25g-10897",
-    "image": "https://megafood.dk/product/image/mediumlarge/10897_0.jpeg"
+    "image": "https://megafood.dk/product/image/mediumlarge/10897_0.jpeg",
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10899",
@@ -17,7 +18,8 @@
     "weight": "60 g",
     "subcategory": "Blandinger",
     "source": "https://megafood.dk/kilic-7-krydderi-60g-10899",
-    "image": "https://megafood.dk/product/image/mediumlarge/10899_0.jpeg"
+    "image": "https://megafood.dk/product/image/mediumlarge/10899_0.jpeg",
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10672",
@@ -27,7 +29,8 @@
     "weight": "900 g",
     "subcategory": "Bønner",
     "source": "https://megafood.dk/kilic-b%C3%B8nner-r%C3%B8de-kidney-900g-10672",
-    "image": "https://megafood.dk/product/image/mediumlarge/10672_0.jpeg"
+    "image": "https://megafood.dk/product/image/mediumlarge/10672_0.jpeg",
+    "department": "Kolonialvarer"
   },
   {
     "sku": "15934",
@@ -37,7 +40,8 @@
     "weight": "150 g",
     "subcategory": "",
     "source": "https://megafood.dk/_yayla-ost-cecil-ost-150g-15934",
-    "image": "https://megafood.dk/product/image/mediumlarge/15934_0.png"
+    "image": "https://megafood.dk/product/image/mediumlarge/15934_0.png",
+    "department": "Køleprodukter"
   },
   {
     "sku": "10300",
@@ -47,7 +51,8 @@
     "weight": "1 kg",
     "subcategory": "",
     "source": "https://megafood.dk/efepasa-sucuk-kangal-1kg-10300",
-    "image": "https://megafood.dk/product/image/mediumlarge/10300_0.jpeg"
+    "image": "https://megafood.dk/product/image/mediumlarge/10300_0.jpeg",
+    "department": "Køleprodukter"
   },
   {
     "sku": "15832",
@@ -57,7 +62,8 @@
     "weight": "1920 g",
     "subcategory": "",
     "source": "https://megafood.dk/breadhouse-cheesecake-san-sebastian-frost-1920g-15832",
-    "image": null
+    "image": null,
+    "department": "Frostvarer"
   },
   {
     "sku": "11085",
@@ -65,9 +71,10 @@
     "brand": "KILIC",
     "category": "Krydderier",
     "weight": "1000 g",
-    "subcategory": "",
+    "subcategory": "Blandinger",
     "image": "https://megafood.dk/product/image/mediumlarge/11085_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "11123",
@@ -75,9 +82,10 @@
     "brand": "KILIC",
     "category": "Krydderier",
     "weight": "250 g",
-    "subcategory": "",
+    "subcategory": "Blandinger",
     "image": "https://megafood.dk/product/image/mediumlarge/11123_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10659",
@@ -87,7 +95,8 @@
     "weight": "45 g",
     "subcategory": "",
     "image": "https://megafood.dk/product/image/mediumlarge/10659_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10903",
@@ -97,7 +106,8 @@
     "weight": "35 g",
     "subcategory": "",
     "image": "https://megafood.dk/product/image/mediumlarge/10903_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10907",
@@ -105,9 +115,10 @@
     "brand": "KILIC",
     "category": "Krydderier",
     "weight": "60 g",
-    "subcategory": "",
+    "subcategory": "Blandinger",
     "image": "https://megafood.dk/product/image/mediumlarge/10907_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10908",
@@ -115,9 +126,10 @@
     "brand": "KILIC",
     "category": "Krydderier",
     "weight": "25 g",
-    "subcategory": "",
+    "subcategory": "Urteagtig/ Grøn",
     "image": "https://megafood.dk/product/image/mediumlarge/10908_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10911",
@@ -125,9 +137,10 @@
     "brand": "KILIC",
     "category": "Krydderier",
     "weight": "50 g",
-    "subcategory": "",
+    "subcategory": "Blandinger",
     "image": "https://megafood.dk/product/image/mediumlarge/10911_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10913",
@@ -137,7 +150,8 @@
     "weight": "80 g",
     "subcategory": "",
     "image": "https://megafood.dk/product/image/mediumlarge/10913_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10661",
@@ -147,7 +161,8 @@
     "weight": "900 g",
     "subcategory": "Bønner",
     "image": "https://megafood.dk/product/image/mediumlarge/10661_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10663",
@@ -157,7 +172,8 @@
     "weight": "900 g",
     "subcategory": "Bønner",
     "image": "https://megafood.dk/product/image/mediumlarge/10663_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10669",
@@ -167,7 +183,8 @@
     "weight": "900 g",
     "subcategory": "Bønner",
     "image": "https://megafood.dk/product/image/mediumlarge/10669_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10671",
@@ -177,7 +194,8 @@
     "weight": "900 g",
     "subcategory": "Bønner",
     "image": "https://megafood.dk/product/image/mediumlarge/10671_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10674",
@@ -187,7 +205,8 @@
     "weight": "900 g",
     "subcategory": "Bønner",
     "image": "https://megafood.dk/product/image/mediumlarge/10674_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10209",
@@ -195,9 +214,10 @@
     "brand": "Ciloglu",
     "category": "Krydderier",
     "weight": "60 g",
-    "subcategory": "",
+    "subcategory": "Blandinger",
     "image": "https://megafood.dk/product/image/mediumlarge/10209_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "10198",
@@ -205,9 +225,10 @@
     "brand": "Ciloglu",
     "category": "Krydderier",
     "weight": "75 g",
-    "subcategory": "",
+    "subcategory": "Blandinger",
     "image": "https://megafood.dk/product/image/mediumlarge/10198_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Kolonialvarer"
   },
   {
     "sku": "15932",
@@ -217,7 +238,8 @@
     "weight": "150 g",
     "subcategory": "",
     "image": "https://megafood.dk/product/image/mediumlarge/15932_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Køleprodukter"
   },
   {
     "sku": "15933",
@@ -227,7 +249,8 @@
     "weight": "150 g",
     "subcategory": "",
     "image": "https://megafood.dk/product/image/mediumlarge/15933_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Køleprodukter"
   },
   {
     "sku": "10006",
@@ -237,7 +260,8 @@
     "weight": "10 kg",
     "subcategory": "",
     "image": "https://megafood.dk/product/image/mediumlarge/10006_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Køleprodukter"
   },
   {
     "sku": "14303",
@@ -247,16 +271,18 @@
     "weight": "155 g",
     "subcategory": "",
     "image": "https://megafood.dk/product/image/mediumlarge/14303_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Køleprodukter"
   },
   {
     "sku": "10301",
     "name": "Sucuk, Pasam, Parmak",
     "brand": "Efepasa",
-    "category": "Mejeriprodukter",
+    "category": "Kødprodukter",
     "weight": "1 kg",
     "subcategory": "",
     "image": "https://megafood.dk/product/image/mediumlarge/10301_0.jpeg",
-    "source": null
+    "source": null,
+    "department": "Køleprodukter"
   }
 ]
