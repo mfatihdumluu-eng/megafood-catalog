@@ -1,0 +1,1 @@
+{"name":"megafood-catalog","version":"1.0.0","type":"module","scripts":{"start":"node server.js","build":"vite build"},"dependencies":{"express":"^4.21.2","pg":"^8.13.3","react":"^19.0.0","react-dom":"^19.0.0","vite":"^6.1.0"}}
