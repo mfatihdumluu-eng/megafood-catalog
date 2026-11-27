@@ -1124,5 +1124,33 @@
     "demo": true,
     "shape": "box",
     "color": "#b77c40"
+  },
+  {
+    "sku": "DEMO-061",
+    "name": "Pilavlık Pirinç",
+    "brand": "Demo Koleksiyon",
+    "category": "Kornprodukter",
+    "subcategory": "Ris",
+    "department": "Kolonialvarer",
+    "weight": "900 g",
+    "image": null,
+    "source": null,
+    "demo": true,
+    "shape": "bag",
+    "color": "#bc9145"
+  },
+  {
+    "sku": "DEMO-062",
+    "name": "Bulgur",
+    "brand": "Demo Koleksiyon",
+    "category": "Kornprodukter",
+    "subcategory": "Bulgur",
+    "department": "Kolonialvarer",
+    "weight": "900 g",
+    "image": null,
+    "source": null,
+    "demo": true,
+    "shape": "bag",
+    "color": "#bc9145"
   }
 ]
