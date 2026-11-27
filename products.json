@@ -58,5 +58,205 @@
     "subcategory": "",
     "source": "https://megafood.dk/breadhouse-cheesecake-san-sebastian-frost-1920g-15832",
     "image": null
+  },
+  {
+    "sku": "11085",
+    "name": "7 Krydderi",
+    "brand": "KILIC",
+    "category": "Krydderier",
+    "weight": "1000 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/11085_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "11123",
+    "name": "7 Krydderi",
+    "brand": "KILIC",
+    "category": "Krydderier",
+    "weight": "250 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/11123_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10659",
+    "name": "Allehånde, Hel",
+    "brand": "KILIC",
+    "category": "Krydderier",
+    "weight": "45 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/10659_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10903",
+    "name": "Anis, Hel",
+    "brand": "KILIC",
+    "category": "Krydderier",
+    "weight": "35 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/10903_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10907",
+    "name": "Barbecue",
+    "brand": "KILIC",
+    "category": "Krydderier",
+    "weight": "60 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/10907_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10908",
+    "name": "Basilikum",
+    "brand": "KILIC",
+    "category": "Krydderier",
+    "weight": "25 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/10908_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10911",
+    "name": "Biryani Masala",
+    "brand": "KILIC",
+    "category": "Krydderier",
+    "weight": "50 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/10911_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10913",
+    "name": "Bukkehornsfrø, Hel",
+    "brand": "KILIC",
+    "category": "Krydderier",
+    "weight": "80 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/10913_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10661",
+    "name": "Bønner, Brune",
+    "brand": "KILIC",
+    "category": "Bælgfrugter",
+    "weight": "900 g",
+    "subcategory": "Bønner",
+    "image": "https://megafood.dk/product/image/mediumlarge/10661_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10663",
+    "name": "Bønner, Grønne Mung",
+    "brand": "KILIC",
+    "category": "Bælgfrugter",
+    "weight": "900 g",
+    "subcategory": "Bønner",
+    "image": "https://megafood.dk/product/image/mediumlarge/10663_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10669",
+    "name": "Bønner, Hvide",
+    "brand": "KILIC",
+    "category": "Bælgfrugter",
+    "weight": "900 g",
+    "subcategory": "Bønner",
+    "image": "https://megafood.dk/product/image/mediumlarge/10669_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10671",
+    "name": "Bønner, Pinto",
+    "brand": "KILIC",
+    "category": "Bælgfrugter",
+    "weight": "900 g",
+    "subcategory": "Bønner",
+    "image": "https://megafood.dk/product/image/mediumlarge/10671_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10674",
+    "name": "Bønner, Sorte",
+    "brand": "KILIC",
+    "category": "Bælgfrugter",
+    "weight": "900 g",
+    "subcategory": "Bønner",
+    "image": "https://megafood.dk/product/image/mediumlarge/10674_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10209",
+    "name": "Krydderimix, Grill",
+    "brand": "Ciloglu",
+    "category": "Krydderier",
+    "weight": "60 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/10209_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10198",
+    "name": "Krydderimix, Adana Kebab",
+    "brand": "Ciloglu",
+    "category": "Krydderier",
+    "weight": "75 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/10198_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "15932",
+    "name": "Dil ost",
+    "brand": "Yayla",
+    "category": "Mejeriprodukter",
+    "weight": "150 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/15932_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "15933",
+    "name": "Orgu ost",
+    "brand": "Yayla",
+    "category": "Mejeriprodukter",
+    "weight": "150 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/15933_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10006",
+    "name": "Restaurant Yoghurt",
+    "brand": "Abeta",
+    "category": "Mejeriprodukter",
+    "weight": "10 kg",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/10006_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "14303",
+    "name": "Fløde, m/Honning",
+    "brand": "Gazi",
+    "category": "Mejeriprodukter",
+    "weight": "155 g",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/14303_0.jpeg",
+    "source": null
+  },
+  {
+    "sku": "10301",
+    "name": "Sucuk, Pasam, Parmak",
+    "brand": "Efepasa",
+    "category": "Mejeriprodukter",
+    "weight": "1 kg",
+    "subcategory": "",
+    "image": "https://megafood.dk/product/image/mediumlarge/10301_0.jpeg",
+    "source": null
   }
 ]
